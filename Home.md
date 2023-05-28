@@ -1,1 +1,1 @@
-此為Minecraft伺服器 領土征戰(Territory Conquest) 的官方教學網站!
+此為Minecraft伺服器 領土征戰(Territory Conquest) 的官方教學網站! (未完工)
