@@ -1,1 +1,6 @@
-Welcome to the Territory-Conquest-wiki wiki!
+此為Minecraft伺服器 領土征戰(Territory Conquest) 的完整官方教學網站! (未完工) <br />
+Discord: https://discord.gg/8SY8zz78cW
+# 本教學基本知識
+* `[要改的文字]`代表要將整個`[要改的文字]`改成自己想要的字
+* `(文字)`代表不一定要的文字，但是加了會有不一樣的功能
+* 本教學主旨為使玩家了解伺服器基本的系統、玩法 可能不一定包含所有功能的介紹 但會盡量使玩家能充分了解遊戲內容 (若有什麼建議或問題都可以到官方Discord交流)
